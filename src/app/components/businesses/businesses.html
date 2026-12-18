@@ -1,0 +1,92 @@
+
+<section class="business-section" id="businesses">
+
+  <div class="business-container">
+
+    <!-- Section Header -->
+    <div class="section-header">
+
+      <span class="section-tag">OUR BUSINESS PORTFOLIO</span>
+
+      <h2>
+        Multiple Businesses.
+        <span>One Dynamic Enterprise.</span>
+      </h2>
+
+      <p>
+        Explore our diverse business activities across different
+        industries, services and opportunities.
+      </p>
+
+    </div>
+
+    <!-- Business Cards -->
+    <div class="business-grid">
+
+      @for (business of businessList; track business.id) {
+
+        <article class="business-card">
+
+          <div class="business-image">
+
+            <img
+              [src]="business.image"
+              [alt]="business.title"
+              loading="lazy">
+
+            <span class="business-category">
+              {{ business.category }}
+            </span>
+
+            <div class="image-overlay"></div>
+
+            <div class="business-icon">
+              {{ business.icon }}
+            </div>
+
+          </div>
+
+          <div class="business-content">
+
+            <h3>{{ business.title }}</h3>
+
+            <p>{{ business.description }}</p>
+
+            <a [href]="business.link" class="business-link">
+              Explore Business
+              <span>→</span>
+            </a>
+
+          </div>
+
+        </article>
+
+      }
+
+    </div>
+
+    <!-- Bottom CTA -->
+    <div class="business-bottom">
+
+      <div>
+        <span class="bottom-tag">HAVE A BUSINESS ENQUIRY?</span>
+
+        <h3>Let's Build New Opportunities Together.</h3>
+
+      </div>
+
+      <a
+        href="https://wa.me/919885474826"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="business-cta">
+
+        Contact Our Team ↗
+
+      </a>
+
+    </div>
+
+  </div>
+
+</section>

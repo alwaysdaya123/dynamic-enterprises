@@ -1,0 +1,44 @@
+<section class="supplies-section" id="supplies">
+  <div class="section-heading">
+    <span class="section-tag">SUPPLY & DISTRIBUTION</span>
+    <h2>General <span>Supplies</span></h2>
+    <p>
+      Exploring supply solutions for individual customers,
+      businesses and organizations.
+    </p>
+  </div>
+
+  <div class="supplies-grid">
+    @for (item of supplyCategories; track item.title) {
+      <article class="supply-card">
+        <div class="supply-image">
+          <img [src]="item.image" [alt]="item.title">
+          <span class="supply-icon">{{ item.icon }}</span>
+        </div>
+
+        <div class="supply-content">
+          <h3>{{ item.title }}</h3>
+          <p>{{ item.description }}</p>
+          <a [href]="whatsappLink"
+             target="_blank"
+             rel="noopener noreferrer">
+            Enquire Now →
+          </a>
+        </div>
+      </article>
+    }
+  </div>
+
+  <div class="supplies-cta">
+    <div>
+      <h3>Need a Specific Product or Supply?</h3>
+      <p>Contact us with your requirements for further discussion.</p>
+    </div>
+
+    <a [href]="whatsappLink"
+       target="_blank"
+       rel="noopener noreferrer">
+      Contact Us on WhatsApp
+    </a>
+  </div>
+</section>

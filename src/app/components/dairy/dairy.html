@@ -1,0 +1,26 @@
+<section class="dairy-section" id="dairy">
+  <div class="section-heading">
+    <span class="section-tag">AGRICULTURE & DAIRY</span>
+    <h2>Dairy <span>Farms</span></h2>
+    <p>
+      Discover our dairy farming activities, milk-related offerings
+      and agricultural business opportunities.
+    </p>
+  </div>
+
+  <div class="dairy-grid">
+    @for (item of dairyServices; track item.title) {
+      <article class="dairy-card">
+        <div class="image-wrapper">
+          <img [src]="item.image" [alt]="item.title">
+          <span class="dairy-icon">{{ item.icon }}</span>
+        </div>
+
+        <div class="card-content">
+          <h3>{{ item.title }}</h3>
+          <p>{{ item.description }}</p>
+        </div>
+      </article>
+    }
+  </div>
+</section>

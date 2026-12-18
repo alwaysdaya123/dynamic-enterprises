@@ -1,0 +1,38 @@
+<section class="gallery-section" id="gallery">
+
+  <div class="section-heading">
+    <span class="section-tag">OUR BUSINESS GALLERY</span>
+
+    <h2>Explore Our <span>Gallery</span></h2>
+
+    <p>
+      A visual showcase of our business categories,
+      activities and opportunities.
+    </p>
+  </div>
+
+  <div class="gallery-grid">
+
+    @for (item of galleryImages; track item.title) {
+
+      <article class="gallery-card">
+
+        <img [src]="item.image" [alt]="item.title">
+
+        <div class="gallery-overlay">
+          <span>{{ item.category }}</span>
+          <h3>{{ item.title }}</h3>
+        </div>
+
+      </article>
+
+    }
+
+  </div>
+
+  <div class="gallery-footer">
+    <h3>Dynamic Enterprises and Supplies</h3>
+    <p>Building opportunities through diverse business activities.</p>
+  </div>
+
+</section>

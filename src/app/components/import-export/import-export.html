@@ -1,0 +1,39 @@
+<section class="trade-section" id="import-export">
+  <div class="section-heading">
+    <span class="section-tag">INTERNATIONAL BUSINESS</span>
+    <h2>Import & <span>Export</span></h2>
+    <p>
+      Exploring trade opportunities, product sourcing and supply
+      connections across markets.
+    </p>
+  </div>
+
+  <div class="trade-grid">
+    @for (item of tradeServices; track item.title) {
+      <article class="trade-card">
+        <div class="trade-image">
+          <img [src]="item.image" [alt]="item.title">
+          <span class="trade-icon">{{ item.icon }}</span>
+        </div>
+
+        <div class="trade-content">
+          <h3>{{ item.title }}</h3>
+          <p>{{ item.description }}</p>
+        </div>
+      </article>
+    }
+  </div>
+
+  <div class="trade-cta">
+    <div>
+      <h3>Looking for Trade Opportunities?</h3>
+      <p>Contact our team to discuss your business requirements.</p>
+    </div>
+
+    <a href="https://wa.me/919885474826?text=Hello%2C%20I%20would%20like%20to%20discuss%20import%20and%20export%20business."
+       target="_blank"
+       rel="noopener noreferrer">
+      Contact Us →
+    </a>
+  </div>
+</section>

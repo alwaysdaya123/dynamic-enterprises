@@ -1,0 +1,46 @@
+<section class="services-section" id="services">
+  <div class="section-heading">
+    <span class="section-tag">WHAT WE OFFER</span>
+    <h2>Our Business <span>Services</span></h2>
+    <p>
+      Discover business support and service opportunities
+      offered through Dynamic Enterprises and Supplies.
+    </p>
+  </div>
+
+  <div class="services-grid">
+    @for (service of services; track service.title) {
+      <article class="service-card">
+        <div class="service-image">
+          <img [src]="service.image" [alt]="service.title">
+          <span class="service-icon">{{ service.icon }}</span>
+        </div>
+
+        <div class="service-content">
+          <h3>{{ service.title }}</h3>
+          <p>{{ service.description }}</p>
+
+          <a [href]="whatsappLink"
+             target="_blank"
+             rel="noopener noreferrer">
+            Enquire Now →
+          </a>
+        </div>
+      </article>
+    }
+  </div>
+
+  <div class="services-contact">
+    <div>
+      <span>LET'S WORK TOGETHER</span>
+      <h3>Have a Business Requirement?</h3>
+      <p>Connect with us to discuss your requirements.</p>
+    </div>
+
+    <a [href]="whatsappLink"
+       target="_blank"
+       rel="noopener noreferrer">
+      Talk to Our Team →
+    </a>
+  </div>
+</section>

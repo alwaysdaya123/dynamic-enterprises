@@ -1,0 +1,404 @@
+
+.hero-section {
+  min-height: 100vh;
+  padding: 150px 7% 90px;
+  position: relative;
+  overflow: hidden;
+
+  display: flex;
+  align-items: center;
+
+  background:
+    linear-gradient(
+      115deg,
+      rgba(5, 20, 42, 0.97),
+      rgba(10, 49, 85, 0.88),
+      rgba(8, 28, 52, 0.92)
+    ),
+    url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=2000&q=85');
+
+  background-size: cover;
+  background-position: center;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+
+  background:
+    radial-gradient(
+      circle at 80% 30%,
+      rgba(212, 173, 89, 0.17),
+      transparent 35%
+    ),
+    radial-gradient(
+      circle at 15% 80%,
+      rgba(25, 112, 185, 0.2),
+      transparent 35%
+    );
+}
+
+.hero-container {
+  width: 100%;
+  max-width: 1250px;
+  margin: auto;
+
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  align-items: center;
+  gap: 65px;
+
+  position: relative;
+  z-index: 2;
+}
+
+.hero-content {
+  animation: slideUp 1s ease;
+}
+
+.hero-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+
+  padding: 10px 17px;
+  border-radius: 30px;
+
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+
+  color: #e3c779;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.status-dot {
+  width: 8px;
+  height: 8px;
+  background: #46d89a;
+  border-radius: 50%;
+  box-shadow: 0 0 10px #46d89a;
+}
+
+.hero-content h1 {
+  color: #ffffff;
+  font-size: clamp(38px, 5vw, 65px);
+  line-height: 1.15;
+  font-weight: 800;
+  margin: 28px 0;
+}
+
+.hero-content h1 span {
+  display: block;
+  color: #d4ad59;
+}
+
+.hero-description {
+  color: #c7d4e3;
+  font-size: 16px;
+  line-height: 1.9;
+  max-width: 610px;
+}
+
+.hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin-top: 35px;
+}
+
+.btn-primary,
+.btn-glass {
+  padding: 15px 23px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 700;
+  transition: 0.3s;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #d4ad59, #f2d78d);
+  color: #071b35;
+}
+
+.btn-primary span {
+  margin-left: 10px;
+}
+
+.btn-primary:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(212, 173, 89, 0.3);
+}
+
+.btn-glass {
+  color: #ffffff;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.btn-glass:hover {
+  background: rgba(255, 255, 255, 0.18);
+}
+
+.hero-highlights {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 25px;
+  margin-top: 40px;
+}
+
+.highlight-item {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #d3deea;
+  font-size: 13px;
+}
+
+.highlight-icon {
+  color: #d4ad59;
+  font-size: 18px;
+}
+
+/* Glass card */
+
+.hero-visual {
+  position: relative;
+  padding: 35px 10px;
+  animation: fadeIn 1.2s ease;
+}
+
+.glass-card {
+  padding: 35px;
+  border-radius: 22px;
+
+  background: rgba(255, 255, 255, 0.10);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+
+  box-shadow: 0 25px 70px rgba(0, 0, 0, 0.3);
+}
+
+.card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding-bottom: 25px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.small-label {
+  color: #d4ad59;
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+.card-top h2 {
+  color: #ffffff;
+  font-size: 22px;
+  margin-top: 7px;
+}
+
+.card-logo {
+  width: 52px;
+  height: 52px;
+  display: grid;
+  place-items: center;
+
+  border-radius: 12px;
+  background: linear-gradient(135deg, #d4ad59, #f5df9d);
+  color: #071b35;
+
+  font-size: 30px;
+  font-weight: 900;
+}
+
+.business-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin: 30px 0;
+}
+
+.business-item {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+
+  color: #e4edf6;
+  background: rgba(255, 255, 255, 0.07);
+
+  padding: 15px 12px;
+  border-radius: 9px;
+  font-size: 13px;
+}
+
+.business-check {
+  color: #e4c16e;
+  font-weight: bold;
+}
+
+.card-bottom {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  font-size: 11px;
+  letter-spacing: 2px;
+  color: #bdcddd;
+}
+
+.gold-text {
+  color: #e4c16e;
+  font-weight: bold;
+}
+
+/* Floating cards */
+
+.floating-badge {
+  position: absolute;
+  padding: 13px 18px;
+
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.16);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+
+  backdrop-filter: blur(15px);
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 600;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.floating-badge span {
+  color: #e4c16e;
+  margin-right: 8px;
+}
+
+.badge-one {
+  top: 5px;
+  right: -15px;
+}
+
+.badge-two {
+  bottom: 5px;
+  left: -20px;
+}
+
+/* Scroll */
+
+.hero-scroll {
+  position: absolute;
+  bottom: 25px;
+  left: 50%;
+  transform: translateX(-50%);
+
+  color: #aabbd0;
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+.hero-scroll span {
+  display: block;
+  width: 1px;
+  height: 25px;
+  background: #d4ad59;
+  margin: 0 auto 8px;
+}
+
+/* Animations */
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(35px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+/* Responsive */
+
+@media (max-width: 950px) {
+
+  .hero-container {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .hero-content {
+    text-align: center;
+  }
+
+  .hero-description {
+    margin: auto;
+  }
+
+  .hero-buttons,
+  .hero-highlights {
+    justify-content: center;
+  }
+
+  .hero-visual {
+    max-width: 550px;
+    width: 100%;
+    margin: auto;
+  }
+}
+
+@media (max-width: 600px) {
+
+  .hero-section {
+    padding: 125px 20px 85px;
+  }
+
+  .hero-content h1 {
+    font-size: 39px;
+  }
+
+  .hero-description {
+    font-size: 14px;
+  }
+
+  .glass-card {
+    padding: 22px;
+  }
+
+  .business-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .floating-badge {
+    font-size: 10px;
+    padding: 10px;
+  }
+
+  .badge-one {
+    right: -5px;
+  }
+
+  .badge-two {
+    left: -5px;
+  }
+
+  .hero-highlights {
+    flex-direction: column;
+    align-items: center;
+  }
+}
